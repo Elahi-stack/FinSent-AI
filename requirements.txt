@@ -1,0 +1,26 @@
+# FinSent AI — Financial News Driven Stock Prediction
+# Python 3.13 compatible requirements
+# Install: pip install -r requirements.txt
+
+# ── Dashboard ─────────────────────────────────────────────────────────────────
+streamlit
+
+# ── Core Data Science ─────────────────────────────────────────────────────────
+pandas>=2.3.0
+numpy>=2.2.0
+scikit-learn>=1.7.0
+
+# ── Visualization ─────────────────────────────────────────────────────────────
+matplotlib
+seaborn
+plotly
+
+# ── Financial Data ────────────────────────────────────────────────────────────
+yfinance
+
+# ── NLP ───────────────────────────────────────────────────────────────────────
+textblob
+nltk
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+requests

@@ -1,0 +1,76 @@
+date,company,ticker,headline,source,sentiment_label,stock_movement,open_price,close_price,volume,day_high,day_low
+2024-01-02,Apple,AAPL,Apple Reports Record iPhone Sales During Holiday Season,Reuters,positive,up,185.20,188.63,62345000,189.10,184.50
+2024-01-02,Microsoft,MSFT,Microsoft Azure Cloud Revenue Surges 30% in Q4,Bloomberg,positive,up,374.10,381.54,28123000,382.00,372.80
+2024-01-02,Tesla,TSLA,Tesla Misses Q4 Delivery Expectations Amid Price Wars,CNBC,negative,down,250.80,240.45,95123000,252.10,238.90
+2024-01-02,Google,GOOGL,Alphabet's AI Gemini Launch Exceeds Analyst Estimates,Reuters,positive,up,139.50,143.20,34891000,144.00,138.80
+2024-01-02,Amazon,AMZN,Amazon Prime Membership Hits 200 Million Globally,Bloomberg,positive,up,152.30,156.90,41234000,157.50,151.80
+2024-01-03,Apple,AAPL,Apple Faces EU Antitrust Probe Over App Store Policies,Reuters,negative,down,188.63,185.90,55678000,189.00,185.00
+2024-01-03,Microsoft,MSFT,Microsoft Acquires AI Startup for $1.5 Billion to Boost Copilot,Bloomberg,positive,up,381.54,386.72,31456000,387.50,380.00
+2024-01-03,Tesla,TSLA,Tesla Announces New Gigafactory in India Partnership,CNBC,positive,up,240.45,252.30,88432000,253.80,239.50
+2024-01-03,Google,GOOGL,Google Lays Off 500 Engineers in Ad Revenue Restructuring,Reuters,negative,down,143.20,140.50,29834000,143.80,139.80
+2024-01-03,Amazon,AMZN,Amazon Web Services Secures $5B Government Cloud Contract,Bloomberg,positive,up,156.90,161.20,38921000,162.00,156.00
+2024-01-04,Apple,AAPL,Apple Vision Pro Pre-Orders Sell Out in Minutes,Reuters,positive,up,185.90,190.32,70123000,191.00,185.20
+2024-01-04,Microsoft,MSFT,Microsoft Teams Active Users Decline Amid Competition,Bloomberg,negative,down,386.72,380.10,27654000,387.00,379.50
+2024-01-04,Tesla,TSLA,Tesla Recalls 200000 Vehicles Over Autopilot Software Issue,CNBC,negative,down,252.30,241.80,91234000,253.00,240.50
+2024-01-04,Google,GOOGL,DeepMind's AlphaCode Outperforms Human Programmers in Tests,Reuters,positive,up,140.50,144.80,32156000,145.20,140.00
+2024-01-04,Amazon,AMZN,Amazon Expands Same-Day Delivery to 25 New US Cities,Bloomberg,positive,up,161.20,164.50,40678000,165.00,160.80
+2024-01-05,Apple,AAPL,Apple iPhone Revenue Declines in China Due to Huawei Competition,Reuters,negative,down,190.32,186.40,65234000,191.00,185.80
+2024-01-05,Microsoft,MSFT,Microsoft Office 365 Security Breach Affects 1M Accounts,Bloomberg,negative,down,380.10,372.50,34891000,380.50,371.80
+2024-01-05,Tesla,TSLA,Tesla FSD Version 12 Receives Positive Early Reviews,CNBC,positive,up,241.80,254.30,102345000,255.00,241.00
+2024-01-05,Google,GOOGL,Google Chrome Dominates 65% of Browser Market Share in 2023,Reuters,positive,up,144.80,147.20,28934000,147.80,144.00
+2024-01-05,Amazon,AMZN,Amazon Pharmacy Expansion Targets CVS and Walgreens Market Share,Bloomberg,positive,up,164.50,168.90,42123000,169.50,164.00
+2024-01-08,Apple,AAPL,Apple Partners with OpenAI to Integrate ChatGPT in iOS 18,Reuters,positive,up,186.40,192.50,78234000,193.20,186.00
+2024-01-08,Microsoft,MSFT,Microsoft Cloud Revenue Crosses $100B Annual Run Rate,Bloomberg,positive,up,372.50,381.80,29456000,382.50,371.80
+2024-01-08,Tesla,TSLA,Tesla Q4 2023 Revenue Disappoints Wall Street Analysts,CNBC,negative,down,254.30,244.60,88901000,255.00,243.80
+2024-01-08,Google,GOOGL,Google to Lay Off 12000 Employees Amid Cost Cutting Measures,Reuters,negative,down,147.20,140.80,35678000,147.50,140.00
+2024-01-08,Amazon,AMZN,Amazon Prime Video Gains 10M New Subscribers with NFL Rights,Bloomberg,positive,up,168.90,172.30,38234000,173.00,168.00
+2024-01-09,Apple,AAPL,Apple Supply Chain Disruption from Taiwan Geopolitical Tension,Reuters,negative,down,192.50,188.30,59123000,193.00,187.80
+2024-01-09,Microsoft,MSFT,Microsoft Copilot AI Integration Boosts Enterprise Productivity 20%,Bloomberg,positive,up,381.80,388.40,32567000,389.00,381.00
+2024-01-09,Tesla,TSLA,Tesla Price Cuts Drive 15% Increase in Weekly Orders,CNBC,positive,up,244.60,256.80,95432000,257.50,244.00
+2024-01-09,Google,GOOGL,Alphabet Announces $70B Stock Buyback Program,Reuters,positive,up,140.80,145.90,31234000,146.50,140.00
+2024-01-09,Amazon,AMZN,Amazon Alexa AI Upgrade Competes Directly with ChatGPT,Bloomberg,positive,up,172.30,175.60,40123000,176.20,172.00
+2024-01-10,Apple,AAPL,Apple Watch Series 10 Leaks Reveal New Health Monitoring Features,Reuters,positive,up,188.30,191.80,62345000,192.50,188.00
+2024-01-10,Microsoft,MSFT,Microsoft Gaming Revenue Jumps 49% After Activision Merger,Bloomberg,positive,up,388.40,394.20,35678000,395.00,388.00
+2024-01-10,Tesla,TSLA,CEO Elon Musk Sells $3.5B in Tesla Shares for SpaceX Funding,CNBC,negative,down,256.80,248.90,102765000,257.50,248.00
+2024-01-10,Google,GOOGL,Google Search Market Share Slips as AI Chatbots Gain Popularity,Reuters,negative,down,145.90,142.30,29876000,146.20,141.80
+2024-01-10,Amazon,AMZN,Amazon Grocery Delivery Business Shows Profitability for First Time,Bloomberg,positive,up,175.60,179.20,41567000,180.00,175.00
+2024-01-11,Apple,AAPL,Apple Achieves Record $3.2T Market Capitalization Milestone,Reuters,positive,up,191.80,195.60,71234000,196.20,191.50
+2024-01-11,Microsoft,MSFT,Microsoft Azure Expands to 10 New African Data Centers,Bloomberg,positive,up,394.20,399.80,30123000,400.50,393.80
+2024-01-11,Tesla,TSLA,Tesla Cybertruck Production Ramps Up Exceeding Forecasts,CNBC,positive,up,248.90,258.40,98123000,259.00,248.00
+2024-01-11,Google,GOOGL,Google's Waymo Robotaxi Service Expands to Three New Cities,Reuters,positive,up,142.30,147.50,33456000,148.00,142.00
+2024-01-11,Amazon,AMZN,Amazon Logistics Overtakes UPS in US Package Delivery Volume,Bloomberg,positive,up,179.20,183.40,43234000,184.00,179.00
+2024-01-12,Apple,AAPL,Apple Faces Class Action Lawsuit Over iPhone Battery Throttling,Reuters,negative,down,195.60,191.20,58901000,196.00,190.80
+2024-01-12,Microsoft,MSFT,Microsoft Pauses AI Development Over Safety Concerns,Bloomberg,negative,down,399.80,391.40,28765000,400.20,390.80
+2024-01-12,Tesla,TSLA,Tesla Announces New Affordable $25000 Model Expected in 2025,CNBC,positive,up,258.40,268.90,115678000,270.00,258.00
+2024-01-12,Google,GOOGL,Google Cloud Partners with SAP for Enterprise AI Solutions,Reuters,positive,up,147.50,151.20,31567000,151.80,147.00
+2024-01-12,Amazon,AMZN,Amazon Faces FTC Antitrust Investigation Over Marketplace Practices,Bloomberg,negative,down,183.40,178.90,45123000,184.00,178.50
+2024-01-15,Apple,AAPL,Apple Vision Pro Launch Day Reviews Are Overwhelmingly Positive,Reuters,positive,up,191.20,196.50,80234000,197.20,190.80
+2024-01-15,Microsoft,MSFT,Microsoft Q2 Earnings Beat Expectations by Wide Margin,Bloomberg,positive,up,391.40,401.60,38901000,402.50,391.00
+2024-01-15,Tesla,TSLA,Tesla Faces Production Challenges at Shanghai Gigafactory,CNBC,negative,down,268.90,258.30,92345000,269.50,257.80
+2024-01-15,Google,GOOGL,Alphabet Q4 Revenue Grows 13% Driven by Cloud Business,Reuters,positive,up,151.20,156.80,35678000,157.20,151.00
+2024-01-15,Amazon,AMZN,Amazon Launches AI Shopping Assistant to Boost Conversion Rates,Bloomberg,positive,up,178.90,183.60,42891000,184.20,178.50
+2024-01-16,Apple,AAPL,Apple Stops Selling Apple Watch Over Patent Dispute With Masimo,Reuters,negative,down,196.50,190.80,62345000,197.00,190.00
+2024-01-16,Microsoft,MSFT,Microsoft and OpenAI Extend Partnership with Additional $10B Investment,Bloomberg,positive,up,401.60,410.20,34567000,411.00,401.00
+2024-01-16,Tesla,TSLA,Tesla Raises Prices in US for Model 3 and Model Y,CNBC,neutral,up,258.30,262.50,78901000,263.50,257.80
+2024-01-16,Google,GOOGL,Google Gemini Ultra Beats GPT-4 on Multiple Benchmarks,Reuters,positive,up,156.80,161.50,33123000,162.00,156.50
+2024-01-16,Amazon,AMZN,Amazon Third-Party Seller Revenue Hits $140B in 2023,Bloomberg,positive,up,183.60,188.20,44567000,188.80,183.00
+2024-01-17,Apple,AAPL,Apple Restores Watch Sales After Court Order Pause,Reuters,positive,up,190.80,194.20,58901000,195.00,190.50
+2024-01-17,Microsoft,MSFT,Microsoft GitHub Copilot Reaches 1.3M Paid Subscribers,Bloomberg,positive,up,410.20,416.80,31234000,417.50,409.80
+2024-01-17,Tesla,TSLA,Elon Musk Demands 25% Voting Control or Builds AI Elsewhere,CNBC,negative,down,262.50,252.80,98234000,263.50,252.00
+2024-01-17,Google,GOOGL,Google Loses $100B in Market Cap After Gemini Demo Errors,Reuters,negative,down,161.50,152.30,56789000,162.00,151.80
+2024-01-17,Amazon,AMZN,Amazon Announces Massive $4B Investment in UK Operations,Bloomberg,positive,up,188.20,192.80,46123000,193.50,188.00
+2024-01-18,Apple,AAPL,Apple Music Expands Spatial Audio Content Library Dramatically,Reuters,positive,up,194.20,196.80,52345000,197.50,193.80
+2024-01-18,Microsoft,MSFT,Microsoft Surface Sales Decline 30% Amid PC Market Slowdown,Bloomberg,negative,down,416.80,410.30,25678000,417.50,409.80
+2024-01-18,Tesla,TSLA,Tesla Semi Truck Fleet Expands with New Pepsi Order for 400 Units,CNBC,positive,up,252.80,259.40,82345000,260.00,252.00
+2024-01-18,Google,GOOGL,Google Announces $1B Investment in South Korean AI Research Hub,Reuters,positive,up,152.30,156.90,34567000,157.50,152.00
+2024-01-18,Amazon,AMZN,Amazon Q AI Assistant Reaches 1M Enterprise Users in First Month,Bloomberg,positive,up,192.80,197.40,48234000,198.00,192.00
+2024-01-19,Apple,AAPL,Apple's Services Revenue Reaches $85B Annually for First Time,Reuters,positive,up,196.80,200.50,68901000,201.20,196.50
+2024-01-19,Microsoft,MSFT,Microsoft Azure AI Workloads Grow 50% Quarter over Quarter,Bloomberg,positive,up,410.30,419.80,36789000,420.50,410.00
+2024-01-19,Tesla,TSLA,Tesla Model 3 Highland Receives Best EV Award at Detroit Auto Show,CNBC,positive,up,259.40,267.80,95123000,268.50,259.00
+2024-01-19,Google,GOOGL,Google Shopping Ads Revenue Up 11% Year over Year,Reuters,positive,up,156.90,160.20,30234000,161.00,156.50
+2024-01-19,Amazon,AMZN,Amazon Healthcare Unit One Medical Loses Money in First Full Year,Bloomberg,negative,down,197.40,193.50,44890000,198.00,193.00
+2024-01-22,Apple,AAPL,Apple Vision Pro Developers Report Strong Early App Downloads,Reuters,positive,up,200.50,204.80,71234000,205.50,200.00
+2024-01-22,Microsoft,MSFT,Microsoft Bing AI Gains 100M Daily Active Users Milestone,Bloomberg,positive,up,419.80,427.60,33456000,428.00,419.50
+2024-01-22,Tesla,TSLA,Tesla Reports Lowest Quarterly Profit Margin in Four Years,CNBC,negative,down,267.80,256.90,102456000,268.50,256.00
+2024-01-22,Google,GOOGL,Google Assistant to be Replaced by Gemini AI on All Devices,Reuters,positive,up,160.20,164.80,32567000,165.50,160.00
+2024-01-22,Amazon,AMZN,Amazon Prime Day 2024 Breaks Previous Sales Record,Bloomberg,positive,up,193.50,198.60,46789000,199.20,193.00
